@@ -1,3 +1,5 @@
+I recommend running the bot on a Debian Linux server
+
 Install a recent version of python (3.7+)
 If python was already installed, you can check the version using 
 `python3 --version`
