@@ -1,16 +1,22 @@
+Add a phone number to your Twitter account if you haven't already. 
+
 Log into the Twitter developer portal on the account that will retweet ( https://developer.twitter.com/en/portal/dashboard )
 
-Create a new project, add an app, write down all of the keys 
+Fill out the details for your account, if required. 
 
-In your new app, navigate to "User authentication settings"  
+Create a new project/app and write down all of the keys and what their names are.  
+
+On the left, under Project & Apps, select your new app. 
+
+Navigate to "User authentication settings"  
 click "Set up"  
 Select "OAuth1.0a"
 Select "Read and Write"
-Type anything for the callback url and website url
+Type anything for the callback url and website url, for example: `https://twitter.com`
 Save
 
-On the top, click Keys and tokens
-Regenerate the Access Token and Secret with the new permissions and write them down. 
+At the top of the page, click Keys and tokens
+Under "Access Token and Secret" click "Generate" and write down the keys and what their names are. 
 
 Your bot comes with a configuration called `config.json`
 
